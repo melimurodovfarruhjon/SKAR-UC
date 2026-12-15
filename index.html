@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#242523">
+  <meta name="description" content="SKAR UC — удобное пополнение PUBG Mobile UC. Выбери пакет, введи Player ID и оформи заказ.">
+  <title>SKAR UC — PUBG Mobile Top Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SKAR UC — главная">
+        <span class="brand-main">SKAR</span><span class="brand-uc">UC</span>
+        <span class="brand-caption">PUBG MOBILE TOP-UP</span>
+      </a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#packs">Пакеты UC</a>
+        <a href="#how">Как это работает</a>
+        <a href="#support">Поддержка</a>
+      </nav>
+      <a class="header-status" href="#packs"><span class="status-dot"></span> Магазин открыт</a>
+      <button class="mobile-menu" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> PLAYER ZONE <span class="eyebrow-number">/ 001</span></div>
+          <h1>ЗАРЯЖАЙСЯ.<br><span>ВЫХОДИ В БОЙ.</span></h1>
+          <p class="hero-description">Пополнение UC для PUBG MOBILE без лишних действий. Выбери пакет, укажи Player ID и переходи к оплате.</p>
+          <a class="hot-button hero-button" href="#packs"><span>ВЫБРАТЬ UC</span><span class="button-arrow">↗</span></a>
+          <div class="hero-points">
+            <span><i class="mini-check">✓</i> Простой заказ</span>
+            <span><i class="mini-check">✓</i> Поддержка двух стран</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Индустриальная металлическая панель">
+          <div class="art-grid"></div>
+          <div class="art-stamp">FIELD<br>SUPPLY<br><b>01</b></div>
+          <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+          <div class="art-crosshair">+</div>
+          <div class="art-word">DROP<br><em>ZONE</em></div>
+          <div class="art-bottom"><span>SKAR EQUIPMENT DIVISION</span><span>EST. 2026</span></div>
+        </div>
+        <div class="hero-index">SKAR UC <span>—</span> GAME CURRENCY</div>
+      </section>
+
+      <section class="trust-strip" aria-label="Преимущества">
+        <div><span class="strip-icon">01</span><span><b>БЫСТРЫЙ ЗАКАЗ</b><small>Ничего лишнего</small></span></div>
+        <div><span class="strip-icon">02</span><span><b>ПОНЯТНАЯ ОПЛАТА</b><small>Таджикистан и Россия</small></span></div>
+        <div><span class="strip-icon">03</span><span><b>СТАТУС ЗАКАЗА</b><small>Информация о покупке</small></span></div>
+      </section>
+
+      <section class="catalog section" id="packs">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> SUPPLY DEPOT <span class="eyebrow-number">/ 002</span></div>
+            <h2>ВЫБЕРИ СВОЙ <span>ПАКЕТ UC</span></h2></div>
+          <p>Выбери количество UC.<br>Цена появится после настройки каталога.</p>
+        </div>
+        <div class="catalog-notice"><span class="notice-mark">!</span><span>Пакеты и цены сейчас настраиваются. Выбор товара уже работает в демонстрационном режиме.</span></div>
+        <div class="pack-grid" id="packGrid">
+          <button class="pack-card" data-pack="60 UC" type="button"><span class="pack-tag">STARTER</span><span class="uc-coin">UC</span><strong>60 <small>UC</small></strong><span class="pack-price">ЦЕНА СКОРО</span><span class="pack-select">ВЫБРАТЬ <b>↗</b></span></button>
+          <button class="pack-card featured" data-pack="325 UC" type="button"><span class="pack-tag">POPULAR</span><span class="uc-coin">UC</span><strong>325 <small>UC</small></strong><span class="pack-price">ЦЕНА СКОРО</span><span class="pack-select">ВЫБРАТЬ <b>↗</b></span></button>
+          <button class="pack-card" data-pack="660 UC" type="button"><span class="pack-tag">PLAYER</span><span class="uc-coin">UC</span><strong>660 <small>UC</small></strong><span class="pack-price">ЦЕНА СКОРО</span><span class="pack-select">ВЫБРАТЬ <b>↗</b></span></button>
+          <button class="pack-card" data-pack="1800 UC" type="button"><span class="pack-tag">PRO</span><span class="uc-coin">UC</span><strong>1800 <small>UC</small></strong><span class="pack-price">ЦЕНА СКОРО</span><span class="pack-select">ВЫБРАТЬ <b>↗</b></span></button>
+        </div>
+      </section>
+
+      <section class="order-section section" id="order">
+        <div class="order-panel">
+          <div class="order-intro">
+            <div class="eyebrow"><span class="eyebrow-line"></span> QUICK DEPLOY <span class="eyebrow-number">/ 003</span></div>
+            <h2>ТРИ ШАГА.<br><span>И ТЫ ГОТОВ.</span></h2>
+            <p>После выбора пакета заполни данные игрока и выбери страну оплаты. Платёжные методы подключим после согласования провайдера.</p>
+            <div class="steps"><span class="step-number active">01</span><i></i><span class="step-number">02</span><i></i><span class="step-number">03</span></div>
+            <div class="step-labels"><span>ПАКЕТ</span><span>PLAYER ID</span><span>ОПЛАТА</span></div>
+          </div>
+          <form class="order-form" id="orderForm">
+            <div class="selected-pack"><span>ВЫБРАННЫЙ ПАКЕТ</span><strong id="selectedPack">Сначала выбери пакет UC</strong></div>
+            <label for="playerId">PLAYER ID</label>
+            <input id="playerId" name="playerId" inputmode="numeric" autocomplete="off" placeholder="Введи свой PUBG Player ID" required>
+            <label>СТРАНА ОПЛАТЫ</label>
+            <div class="country-options">
+              <label class="country-option"><input type="radio" name="country" value="Таджикистан" checked><span>🇹🇯 Таджикистан <small>TJS</small></span></label>
+              <label class="country-option"><input type="radio" name="country" value="Россия"><span>🇷🇺 Россия <small>RUB</small></span></label>
+            </div>
+            <label for="contact">КОНТАКТ ДЛЯ СТАТУСА ЗАКАЗА <small>(необязательно)</small></label>
+            <input id="contact" name="contact" autocomplete="email" placeholder="Telegram или номер телефона">
+            <button class="hot-button submit-button" type="submit"><span>ПРОДОЛЖИТЬ К ОПЛАТЕ</span><span class="button-arrow">↗</span></button>
+            <p class="form-footnote">Сейчас это демонстрационная форма. Реальная оплата не списывается.</p>
+            <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="how section" id="how">
+        <div class="eyebrow"><span class="eyebrow-line"></span> FIELD MANUAL <span class="eyebrow-number">/ 004</span></div>
+        <h2>БЕЗ ЛИШНИХ <span>ДВИЖЕНИЙ.</span></h2>
+        <div class="how-grid">
+          <article><span class="how-num">01</span><h3>ВЫБЕРИ UC</h3><p>Найди подходящий пакет в каталоге.</p></article>
+          <article><span class="how-num">02</span><h3>ВВЕДИ PLAYER ID</h3><p>Укажи ID и выбери страну оплаты.</p></article>
+          <article><span class="how-num">03</span><h3>ОПЛАТИ ЗАКАЗ</h3><p>Перейди к доступному способу оплаты и следи за статусом.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="support">
+      <a class="brand footer-brand" href="#"><span class="brand-main">SKAR</span><span class="brand-uc">UC</span><span class="brand-caption">PUBG MOBILE TOP-UP</span></a>
+      <p>Игровая валюта. Чёткий заказ. Никаких лишних шагов.</p>
+      <span class="footer-copy">© 2026 SKAR UC. НЕОФИЦИАЛЬНЫЙ СЕРВИС ПОПОЛНЕНИЯ.</span>
+    </footer>
+  </div>
+</body>
+</html>
