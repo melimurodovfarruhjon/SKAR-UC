@@ -54,3 +54,65 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 .guarantee p{margin:1px 0 0;font-size:12px;line-height:1.1;color:#aaa69e}
 @media(max-width:850px){.topbar{gap:10px;padding:0 12px}.brand{font-size:23px;padding:0 10px}.navigation{gap:10px}.navigation a{font-size:11px}.login-button{font-size:11px;padding:8px}.dashboard{gap:10px}.info-panel{padding:14px 10px}}
 @media(max-width:650px){.topbar{height:auto;min-height:64px;flex-wrap:wrap;padding:0 12px 10px;gap:0}.brand{height:60px;border:0;padding:0 10px}.login-button{margin-left:auto}.navigation{order:3;flex-basis:100%;height:38px;overflow-x:auto;justify-content:flex-start;gap:22px;padding:0 6px}.navigation a{font-size:11px}.hero{min-height:390px;padding:52px 14px 28px}.hero h1{font-size:clamp(65px,17vw,100px);letter-spacing:-3px}.tagline{font-size:17px;line-height:1.15}.intro{font-size:16px}.hero-actions{gap:12px;margin-top:27px}.metal-button{min-width:0;flex:1;max-width:190px;min-height:58px;padding:8px 12px;font-size:20px}.dashboard{grid-template-columns:1fr;max-width:420px;gap:12px;padding:0 16px}.info-panel{min-height:165px}.guarantees-panel{min-height:160px}}
+
+/* Realistic fabricated-metal detailing: welded seams, heat tint and fasteners */
+.topbar{
+  background-image:
+    radial-gradient(ellipse 5px 2px at 8% 96%,#f18a4c 0,rgba(214,104,51,.72) 35%,transparent 78%),
+    radial-gradient(ellipse 4px 2px at 31% 96%,#f5a05b 0,rgba(193,81,39,.6) 38%,transparent 78%),
+    radial-gradient(ellipse 5px 2px at 69% 96%,#e77b43 0,rgba(173,72,37,.65) 38%,transparent 78%),
+    radial-gradient(ellipse 4px 2px at 91% 96%,#e98b50 0,rgba(173,72,37,.6) 38%,transparent 78%),
+    linear-gradient(180deg,#55534d 0%,#373632 18%,#292825 72%,#171715 100%);
+}
+.topbar{border-bottom:1px solid #100f0e;box-shadow:0 4px 12px #000b,inset 0 1px #d5cfc044,inset 0 -4px 5px #000b}
+.topbar .brand{position:relative}
+.topbar .brand:after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:5px;
+  background:repeating-linear-gradient(90deg,transparent 0 5px,rgba(255,175,110,.65) 5px 7px,rgba(80,35,22,.8) 7px 10px,transparent 10px 15px);
+  opacity:.5;filter:blur(.25px)
+}
+.info-panel{
+  border:2px solid #6d6961;
+  background-image:
+    radial-gradient(ellipse at 4% 2%,rgba(255,169,96,.24),transparent 12%),
+    radial-gradient(ellipse at 96% 98%,rgba(255,105,47,.18),transparent 15%),
+    linear-gradient(145deg,rgba(84,82,76,.97),rgba(29,29,27,.98) 43%,rgba(57,55,50,.98));
+  box-shadow:0 6px 14px #000c,inset 0 1px 2px #e1d8c866,inset 0 -3px 10px #000c,0 0 0 1px #171614;
+}
+.info-panel:before{
+  inset:5px;border:1px solid rgba(12,12,11,.95);border-radius:4px;
+  background:
+    radial-gradient(circle at 5px 5px,#c7c2b7 0 1px,#6e6a61 2px,#171715 4px,transparent 5px),
+    radial-gradient(circle at calc(100% - 5px) 5px,#c7c2b7 0 1px,#6e6a61 2px,#171715 4px,transparent 5px),
+    radial-gradient(circle at 5px calc(100% - 5px),#c7c2b7 0 1px,#6e6a61 2px,#171715 4px,transparent 5px),
+    radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#c7c2b7 0 1px,#6e6a61 2px,#171715 4px,transparent 5px);
+  background-repeat:no-repeat;pointer-events:none
+}
+.info-panel:after{
+  left:8%;right:8%;top:1px;height:3px;
+  background:repeating-linear-gradient(90deg,transparent 0 7px,rgba(255,176,112,.8) 7px 10px,rgba(135,56,30,.9) 10px 13px,transparent 13px 18px);
+  box-shadow:0 0 5px #ef783d,0 1px 4px #000;opacity:.82
+}
+/* Short weld beads and orange heat marks around the control plates */
+.metal-button,.small-button,.login-button{position:relative;isolation:isolate}
+.metal-button:before,.small-button:before,.login-button:before{
+  content:"";position:absolute;inset:4px;border:1px solid rgba(255,193,145,.48);
+  border-radius:inherit;pointer-events:none;z-index:-1;
+  box-shadow:inset 0 0 5px rgba(255,139,75,.38)
+}
+.metal-button:after,.small-button:after,.login-button:after{
+  content:"";position:absolute;left:12%;right:12%;top:-4px;height:3px;border-radius:50%;
+  background:repeating-linear-gradient(90deg,transparent 0 5px,#ffc18a 5px 7px,#b54e2c 7px 9px,transparent 9px 13px);
+  filter:drop-shadow(0 0 3px #ff783c);opacity:.9;pointer-events:none
+}
+.hero{position:relative}
+.hero:before{
+  content:"";position:absolute;top:13px;left:2.5%;right:2.5%;height:9px;pointer-events:none;opacity:.42;
+  background:repeating-linear-gradient(90deg,transparent 0 11px,rgba(235,133,78,.8) 11px 14px,rgba(35,20,15,.8) 14px 18px,transparent 18px 27px);
+  filter:blur(.7px)
+}
+.topbar:before,.topbar:after{box-shadow:inset 0 0 3px #aaa59a,0 0 4px #000}
+@media(max-width:650px){
+  .hero:before{top:8px;left:5%;right:5%}
+  .info-panel:before{inset:4px}
+}
