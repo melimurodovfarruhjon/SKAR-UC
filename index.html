@@ -3,25 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#555650">
-  <title>SKAR UC</title>
+  <meta name="theme-color" content="#242321">
+  <title>SKAR UC — игровая валюта и турниры</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="steel-sheet" aria-label="Сплошной лист из состаренной стали">
-    <span class="corner-bolt bolt-top-left" aria-hidden="true"></span>
-    <span class="corner-bolt bolt-top-right" aria-hidden="true"></span>
-    <span class="corner-bolt bolt-bottom-left" aria-hidden="true"></span>
-    <span class="corner-bolt bolt-bottom-right" aria-hidden="true"></span>
-    <span class="wear rust-one" aria-hidden="true"></span>
-    <span class="wear rust-two" aria-hidden="true"></span>
-    <span class="wear rust-three" aria-hidden="true"></span>
-    <span class="chip chip-one" aria-hidden="true"></span>
-    <span class="chip chip-two" aria-hidden="true"></span>
-    <span class="chip chip-three" aria-hidden="true"></span>
-    <span class="dent dent-one" aria-hidden="true"></span>
-    <span class="dent dent-two" aria-hidden="true"></span>
-    <span class="dent dent-three" aria-hidden="true"></span>
-  </main>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SKAR UC">SKAR UC</a>
+      <nav class="navigation" aria-label="Главная навигация">
+        <a href="#tournaments">TOURNAMENTS</a>
+        <a class="active" href="#buy">BUY UC</a>
+        <a href="#sell">SELL UC</a>
+        <a href="#rating">RATING</a>
+        <a href="#support">SUPPORT</a>
+        <a href="#about">ABOUT US</a>
+      </nav>
+      <a class="login-button" href="#profile">LOGIN / PROFILE</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>SKAR UC</h1>
+          <p class="tagline">ИГРОВАЯ ВАЛЮТА И КИБЕРСПОРТИВНЫЕ ТУРНИРЫ</p>
+          <p class="intro">Покупай и продавай UC по лучшим ценам.<br>Участвуй в турнирах и побеждай.</p>
+          <div class="hero-actions">
+            <a class="metal-button primary" href="#buy">КУПИТЬ UC</a>
+            <a class="metal-button secondary" href="#tournaments">ТУРНИРЫ</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard" aria-label="Информация SKAR UC">
+        <article class="info-panel tournament-panel" id="tournaments">
+          <h2>БЛИЖАЙШИЙ ТУРНИР</h2>
+          <div class="tournament-stats">
+            <div><span>Призовой фонд</span><strong>50 000 UC</strong></div>
+            <div><span>Время до начала</span><strong class="timer">02 : 48 : 45</strong><small>ЧАСЫ&nbsp;&nbsp; МИН.&nbsp;&nbsp; СЕК.</small></div>
+          </div>
+          <a class="small-button" href="#tournaments">УЧАСТВОВАТЬ</a>
+        </article>
+
+        <article class="info-panel rate-panel">
+          <h2>КУРС UC</h2>
+          <div class="rate-fields">
+            <label><span>ПОЛУЧИТЬ ТЕНГЕ</span><input type="number" value="0" min="0" aria-label="Сумма в RUB"></label>
+            <span class="exchange">⇄</span>
+            <label><span>ТРАТИТЬ UC</span><input type="number" value="0" min="0" aria-label="Количество UC"></label>
+          </div>
+          <button class="small-button" type="button">РАССЧИТАТЬ</button>
+        </article>
+
+        <article class="info-panel guarantees-panel">
+          <h2>НАШИ ГАРАНТИИ</h2>
+          <div class="guarantee"><span class="guarantee-icon">♢</span><div><strong>Безопасность</strong><p>Операции проходят под надёжной защитой</p></div></div>
+          <div class="guarantee"><span class="guarantee-icon">◴</span><div><strong>Быстрая доставка</strong><p>Мгновенная доставка UC для каждого заказа</p></div></div>
+        </article>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
