@@ -436,3 +436,80 @@ body:after{opacity:.28;mix-blend-mode:soft-light;background-size:190px 190px}
   .hero{min-height:390px;padding:50px 14px 28px}
   .hero h1{font-size:clamp(65px,17vw,100px);letter-spacing:-3px}
 }
+
+
+/* === Layout correction against supplied 16:9 reference === */
+.hero{
+  min-height:0;
+  padding:48px 20px 18px;
+}
+.hero h1{
+  font-size:clamp(76px,8.8vw,118px);
+  line-height:.96;
+}
+.tagline{margin:10px 0 7px;font-size:clamp(18px,1.85vw,24px)}
+.intro{font-size:18px;line-height:1.18}
+.hero-actions{gap:24px;margin-top:26px}
+.metal-button{min-width:205px;min-height:64px;padding:9px 22px;font-size:25px}
+.dashboard{
+  width:min(100% - 48px, 1010px);
+  max-width:1010px;
+  margin:0 auto 32px;
+  padding:0;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.info-panel{
+  min-width:0;
+  min-height:166px;
+  padding:14px 13px 12px;
+}
+.info-panel h2{font-size:18px;margin-bottom:11px;white-space:nowrap}
+.tournament-stats{gap:7px;justify-content:space-between}
+.tournament-stats>div{min-width:0}
+.tournament-stats span{font-size:11px;white-space:nowrap}
+.tournament-stats strong{font-size:20px;white-space:nowrap}
+.tournament-stats .timer{font-size:18px;letter-spacing:.4px;white-space:nowrap}
+.tournament-stats small{font-size:9px;white-space:nowrap}
+.rate-fields{gap:6px}
+.rate-fields label span{font-size:11px;white-space:nowrap}
+.rate-fields input{height:31px;font-size:14px}
+.exchange{font-size:21px}
+.guarantee{gap:9px;margin:7px 0}
+.guarantee-icon{flex:0 0 25px;font-size:25px}
+.guarantee strong{font-size:13px}
+.guarantee p{font-size:11px;line-height:1.08}
+.small-button{margin-top:10px;min-height:35px;font-size:13px}
+@media(min-width:1100px){
+  .hero{padding-top:45px;padding-bottom:14px}
+  .dashboard{margin-top:0}
+}
+@media(max-width:1050px) and (min-width:651px){
+  .topbar{gap:12px;padding-left:16px;padding-right:16px}
+  .brand{min-width:150px;font-size:23px;padding:0 12px}
+  .navigation{gap:12px}
+  .navigation a{font-size:11px}
+  .login-button{font-size:11px;padding:8px 10px}
+  .dashboard{width:calc(100% - 32px);gap:10px}
+  .info-panel{padding:13px 9px 11px}
+  .info-panel h2{font-size:15px}
+  .tournament-stats{gap:4px}
+  .tournament-stats strong{font-size:18px}
+  .tournament-stats .timer{font-size:16px}
+  .guarantee p{font-size:10px}
+}
+@media(max-width:650px){
+  .hero{min-height:0;padding:42px 14px 25px}
+  .hero h1{font-size:clamp(64px,16vw,92px)}
+  .hero-actions{gap:12px;margin-top:24px}
+  .metal-button{min-width:0;min-height:56px;font-size:19px;padding:8px 10px}
+  .dashboard{width:auto;max-width:420px;margin:0 auto 28px;padding:0 16px;grid-template-columns:1fr;gap:12px}
+  .info-panel{min-height:160px;padding:14px 14px 12px}
+  .info-panel h2{font-size:18px}
+  .tournament-stats{gap:12px}
+  .tournament-stats span{font-size:12px}
+  .tournament-stats strong{font-size:21px}
+  .tournament-stats .timer{font-size:20px}
+  .guarantee strong{font-size:14px}
+  .guarantee p{font-size:12px}
+}
