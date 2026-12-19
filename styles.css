@@ -116,3 +116,112 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
   .hero:before{top:8px;left:5%;right:5%}
   .info-panel:before{inset:4px}
 }
+
+
+/* SKAR UC — welded industrial construction pass */
+:root{
+  --weld-hot:#ff9a58;
+  --weld-mid:#a94d2b;
+  --weld-dark:#261713;
+  --steel-edge:#aaa49a;
+}
+/* Replace the decorative dotted strip with a continuous fabricated seam. */
+.hero:before{
+  top:10px;left:3.2%;right:3.2%;height:16px;opacity:.92;
+  background:
+    radial-gradient(ellipse 7px 3px at 50% 50%,rgba(255,192,133,.95),rgba(198,87,45,.85) 48%,rgba(40,22,17,.9) 78%,transparent 100%),
+    repeating-linear-gradient(90deg,transparent 0 8px,rgba(31,20,16,.9) 8px 10px,rgba(255,166,101,.92) 10px 12px,rgba(117,54,31,.95) 12px 15px,transparent 15px 21px),
+    linear-gradient(180deg,transparent 0 28%,rgba(12,11,10,.9) 30% 42%,rgba(180,83,46,.75) 47%,rgba(255,177,111,.55) 54%,rgba(24,17,14,.95) 66%,transparent 70%);
+  background-size:21px 10px,auto,100% 100%;
+  background-repeat:repeat-x,no-repeat,no-repeat;
+  filter:drop-shadow(0 2px 2px #000) drop-shadow(0 0 4px rgba(226,103,53,.45));
+}
+/* A continuous dark steel plate, with subtle rolled-metal grain and wear. */
+body:before{
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(160,155,145,.12),transparent 48%),
+    radial-gradient(ellipse at 7% 80%,rgba(10,9,8,.46),transparent 32%),
+    radial-gradient(ellipse at 92% 16%,rgba(8,8,7,.38),transparent 34%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,rgba(0,0,0,.018) 1px 3px,transparent 3px 6px),
+    repeating-linear-gradient(91deg,rgba(255,255,255,.012) 0 1px,transparent 1px 5px),
+    linear-gradient(112deg,#55534e 0%,#393834 28%,#302f2b 55%,#494741 100%);
+}
+/* Oxidation patches and scratches, restrained so content remains legible. */
+body:after{opacity:.23;mix-blend-mode:soft-light}
+.site-shell:before{
+  content:"";position:fixed;z-index:0;pointer-events:none;inset:74px 0 0;
+  background:
+    radial-gradient(ellipse 90px 25px at 3% 28%,rgba(142,63,34,.23),transparent 72%),
+    radial-gradient(ellipse 110px 32px at 97% 72%,rgba(126,56,31,.2),transparent 75%),
+    radial-gradient(ellipse 65px 18px at 14% 91%,rgba(177,78,40,.13),transparent 75%),
+    linear-gradient(90deg,rgba(0,0,0,.26),transparent 2.5%,transparent 97.5%,rgba(0,0,0,.28));
+}
+/* Welded perimeter treatment on the three instrument panels. */
+.info-panel{
+  border:2px solid #8a857a;
+  border-radius:7px;
+  background:
+    radial-gradient(ellipse at 4% 4%,rgba(211,117,68,.16),transparent 16%),
+    radial-gradient(ellipse at 96% 96%,rgba(159,67,36,.14),transparent 18%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 4px),
+    linear-gradient(145deg,#4b4943 0%,#292825 43%,#3b3934 100%);
+  box-shadow:
+    0 7px 15px #000d,
+    inset 0 2px 2px rgba(231,224,211,.35),
+    inset 0 -5px 9px rgba(0,0,0,.82),
+    0 0 0 2px #171614,
+    0 0 0 4px rgba(111,105,95,.28);
+}
+.info-panel:before{
+  inset:5px;border:1px solid rgba(10,10,9,.95);
+  background:
+    radial-gradient(circle at 5px 5px,#e0d8c9 0 1px,#81796d 2px,#171614 4px,transparent 5px),
+    radial-gradient(circle at calc(100% - 5px) 5px,#e0d8c9 0 1px,#81796d 2px,#171614 4px,transparent 5px),
+    radial-gradient(circle at 5px calc(100% - 5px),#e0d8c9 0 1px,#81796d 2px,#171614 4px,transparent 5px),
+    radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#e0d8c9 0 1px,#81796d 2px,#171614 4px,transparent 5px);
+  background-repeat:no-repeat;
+}
+.info-panel:after{
+  left:12px;right:12px;top:2px;height:5px;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 4px,rgba(28,17,13,.95) 4px 6px,rgba(255,177,115,.95) 6px 8px,rgba(153,65,35,.95) 8px 11px,transparent 11px 16px);
+  box-shadow:0 1px 3px #000,0 0 5px rgba(237,112,58,.48);
+  filter:blur(.12px);opacity:.95;
+}
+/* Heat-affected metal around button rims; bead-like welds on the upper lip. */
+.metal-button,.small-button,.login-button{
+  border-color:#a35b3a;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,rgba(255,177,113,.42),transparent 55%),
+    linear-gradient(180deg,#d78a5d 0%,#91482f 17%,#48231b 48%,#873c27 76%,#d47745 100%);
+  box-shadow:
+    0 0 0 2px #211713,
+    0 5px 9px #000d,
+    inset 0 2px 2px rgba(255,222,184,.65),
+    inset 0 -4px 6px rgba(20,10,7,.85),
+    0 0 11px rgba(236,103,48,.38);
+}
+.metal-button:before,.small-button:before,.login-button:before{
+  inset:5px;border:1px solid rgba(255,205,161,.62);
+  box-shadow:inset 0 0 7px rgba(255,143,79,.4),0 0 2px rgba(255,191,136,.35);
+}
+.metal-button:after,.small-button:after,.login-button:after{
+  top:-5px;height:4px;left:9%;right:9%;
+  background:repeating-linear-gradient(90deg,transparent 0 4px,#ffd0a0 4px 6px,#a84c2b 6px 9px,transparent 9px 13px);
+  filter:drop-shadow(0 0 3px #f47b42);opacity:.95;
+}
+/* Header lower seam: irregular weld bead and heat tint, not simple glowing dots. */
+.topbar{
+  border-bottom:2px solid #171411;
+  box-shadow:0 5px 12px #000d,inset 0 1px rgba(230,222,208,.28),inset 0 -5px 5px #000b;
+}
+.topbar:after{
+  width:100%;height:7px;top:auto;bottom:-5px;left:0;right:0;
+  background:repeating-linear-gradient(90deg,transparent 0 7px,rgba(255,178,111,.72) 7px 9px,rgba(120,52,29,.9) 9px 12px,transparent 12px 19px);
+  opacity:.65;box-shadow:0 1px 4px #000;
+}
+@media(max-width:650px){
+  .site-shell:before{inset:110px 0 0}
+  .hero:before{top:7px;left:4%;right:4%;height:12px}
+  .info-panel:after{left:9px;right:9px}
+}
