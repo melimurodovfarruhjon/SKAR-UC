@@ -121,3 +121,34 @@ main{position:relative;z-index:2}
 @media(max-width:650px){
  .topbar:before{height:25px;bottom:-13px}
 }
+
+
+/* Reference-derived photographic material pass.
+   The previous turbulence SVG looked like smoke; use the real reference crop instead. */
+html,body{background-color:#292724 !important}
+body{
+ background-image:linear-gradient(rgba(10,9,8,.10),rgba(10,9,8,.20)),url("assets/steel-texture.svg") !important;
+ background-size:cover !important;background-position:center center !important;background-repeat:no-repeat !important;
+}
+.site-shell{background:rgba(10,9,8,.08) !important}
+.topbar{
+ background:
+  linear-gradient(180deg,rgba(8,7,6,.45),rgba(8,7,6,.66)),
+  url("assets/steel-texture.svg") center 38%/cover !important;
+}
+.topbar:before{
+ height:32px !important;bottom:-19px !important;
+ background:url("assets/weld-seam.svg") center/100% 100% no-repeat !important;
+ box-shadow:0 4px 8px #000,0 0 12px rgba(255,104,35,.28) !important;
+}
+.info-panel{
+ background:
+  linear-gradient(180deg,rgba(10,9,8,.48),rgba(10,9,8,.58)),
+  url("assets/steel-texture.svg") center/cover !important;
+}
+.info-panel:after{
+ background:linear-gradient(180deg,#17110d,#9e5934 35%,#e7a06b 50%,#4c291b 76%,#100c09) !important;
+}
+.metal-button.primary,.metal-button.secondary,.small-button,.login-button{
+ filter:drop-shadow(0 4px 3px rgba(0,0,0,.9));
+}
