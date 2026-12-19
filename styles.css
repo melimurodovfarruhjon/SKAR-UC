@@ -153,3 +153,65 @@ body:after{
  .tournament-stats span{font-size:12px}.tournament-stats strong{font-size:21px}.tournament-stats .timer{font-size:20px}
  .guarantee strong{font-size:14px}.guarantee p{font-size:12px}
 }
+
+
+/* === Photographic-style material layer integration === */
+body:before{
+ background:
+  linear-gradient(180deg,rgba(8,8,7,.34),rgba(8,8,7,.12) 30%,rgba(8,8,7,.26)),
+  url("assets/steel-texture.svg") center center / cover fixed,
+  #292a28;
+}
+body:after{opacity:.09;mix-blend-mode:soft-light}
+.site-shell{
+ background:
+  linear-gradient(90deg,rgba(0,0,0,.26),transparent 3%,transparent 97%,rgba(0,0,0,.28));
+}
+.topbar{
+ background:
+  linear-gradient(180deg,rgba(10,10,9,.18),rgba(10,10,9,.55)),
+  url("assets/steel-texture.svg") center 36% / 900px auto,
+  linear-gradient(180deg,#56534e,#201f1d);
+}
+.brand{
+ background:
+  linear-gradient(180deg,rgba(0,0,0,.36),rgba(0,0,0,.62)),
+  url("assets/steel-texture.svg") 20% 42% / 420px auto;
+}
+.hero:before{
+ top:10px;left:3%;right:3%;height:30px;
+ background:url("assets/weld-seam.svg") center center / 100% 100% no-repeat;
+ opacity:.92;filter:drop-shadow(0 3px 3px #000) drop-shadow(0 0 7px rgba(235,91,36,.4));
+}
+.info-panel{
+ background:
+  linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.48)),
+  url("assets/steel-texture.svg") center 45% / 520px auto,
+  linear-gradient(145deg,#55534d,#252422);
+ border-color:#81796d;
+ box-shadow:0 8px 16px #000e,inset 0 1px 2px rgba(239,229,210,.46),
+ inset 0 -7px 12px rgba(0,0,0,.9),0 0 0 2px #111,0 0 0 4px rgba(129,119,104,.32);
+}
+.info-panel:after{
+ left:13px;right:13px;top:0;height:10px;
+ background:url("assets/weld-seam.svg") center center / 100% 100% no-repeat;
+ opacity:.76;filter:drop-shadow(0 1px 2px #000);
+}
+.metal-button,.small-button,.login-button{
+ background:
+  linear-gradient(180deg,rgba(255,177,111,.22),rgba(20,10,7,.35)),
+  url("assets/steel-texture.svg") center 50% / 300px auto,
+  linear-gradient(180deg,#bd6945,#3d2019 48%,#a94d2d);
+ border-color:#c17a52;
+ box-shadow:0 0 0 2px #1b100c,0 6px 10px #000e,inset 0 2px 2px #ffe0bd,
+ inset 0 -5px 7px #1a0d09,0 0 12px rgba(238,100,48,.5);
+}
+.metal-button:after,.small-button:after,.login-button:after{
+ left:7%;right:7%;top:-7px;height:9px;
+ background:url("assets/weld-seam.svg") center center / 100% 100% no-repeat;
+ filter:drop-shadow(0 0 4px #f47b42);opacity:.9;
+}
+@media(max-width:650px){
+ .hero:before{top:7px;height:20px}
+ .info-panel:after{height:8px}
+}
