@@ -215,3 +215,22 @@ body:after{opacity:.09;mix-blend-mode:soft-light}
  .hero:before{top:7px;height:20px}
  .info-panel:after{height:8px}
 }
+
+
+/* FIX: Safari paints the body's solid background above negative-z pseudo layers.
+   Put the steel artwork directly on BODY so the texture is always visible. */
+html{min-height:100%;background:#252523}
+body{
+ min-height:100vh;
+ background-color:#292a28 !important;
+ background-image:
+  linear-gradient(180deg,rgba(8,8,7,.12),rgba(8,8,7,.08) 42%,rgba(8,8,7,.22)),
+  url("assets/steel-texture.svg") !important;
+ background-position:center center !important;
+ background-size:cover !important;
+ background-repeat:no-repeat !important;
+ background-attachment:fixed !important;
+}
+body:before{display:none}
+body:after{display:none}
+.site-shell{background:transparent !important}
