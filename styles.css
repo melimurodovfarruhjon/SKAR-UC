@@ -225,3 +225,112 @@ body:after{opacity:.23;mix-blend-mode:soft-light}
   .hero:before{top:7px;left:4%;right:4%;height:12px}
   .info-panel:after{left:9px;right:9px}
 }
+
+
+/* Reference-match pass: dark forged steel, bolted header plates and hot-weld accents */
+body{background:#252522}
+body:before{
+  z-index:-2;
+  background:
+    radial-gradient(ellipse at 50% 20%,rgba(181,177,165,.2),transparent 43%),
+    radial-gradient(ellipse at 12% 75%,rgba(7,7,6,.6),transparent 37%),
+    radial-gradient(ellipse at 91% 70%,rgba(8,7,6,.58),transparent 39%),
+    radial-gradient(ellipse at 3% 32%,rgba(130,53,25,.18),transparent 12%),
+    radial-gradient(ellipse at 96% 18%,rgba(145,61,28,.16),transparent 13%),
+    repeating-linear-gradient(8deg,rgba(255,255,255,.025) 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(93deg,rgba(0,0,0,.035) 0 1px,transparent 1px 7px),
+    linear-gradient(115deg,#4b4b47 0%,#343431 27%,#292a28 56%,#42413d 100%);
+}
+body:after{opacity:.48;mix-blend-mode:overlay}
+.site-shell{max-width:none;min-height:100vh}
+.topbar{
+ height:74px;padding:0 clamp(18px,4vw,60px);gap:clamp(14px,2.5vw,38px);
+ background:
+  radial-gradient(ellipse at 50% 100%,rgba(255,119,55,.16),transparent 38%),
+  repeating-linear-gradient(90deg,transparent 0 142px,rgba(0,0,0,.28) 143px 145px,rgba(190,184,171,.2) 146px 147px,transparent 149px 100%),
+  linear-gradient(180deg,#55534e 0%,#343330 42%,#1d1c1a 100%);
+ border-top:2px solid #817d74;border-bottom:3px solid #100f0e;
+ box-shadow:0 5px 13px #000c,inset 0 1px 2px #d7d0c044,inset 0 -5px 6px #000c;
+}
+.topbar:before,.topbar:after{width:7px;background:linear-gradient(90deg,#0d0d0c,#99948a 48%,#272522)}
+.brand{
+ min-width:195px;justify-content:center;padding:0 24px;
+ border-left:1px solid #77736a;border-right:1px solid #141311;
+ color:#c98f78;font-size:28px;letter-spacing:-.8px;
+ text-shadow:0 2px 2px #000,0 0 5px #ef754b,0 0 12px #a7442c;
+ background:linear-gradient(90deg,rgba(0,0,0,.25),rgba(125,119,107,.12),rgba(0,0,0,.28));
+}
+.navigation{gap:clamp(15px,2.15vw,34px)}
+.navigation a{font-size:14px;font-weight:700;letter-spacing:.1px}
+.login-button{
+ padding:9px 17px;border:2px solid #ad6749;border-radius:7px;
+ background:linear-gradient(180deg,#a75a3d,#4a251c 48%,#9b4b30);
+ box-shadow:0 0 0 2px #1b1512,0 0 13px #f07843a8,inset 0 1px 2px #ffd2a0;
+}
+.hero{min-height:456px;padding:64px 20px 24px}
+.hero-content{max-width:920px}
+.hero h1{
+ font-size:clamp(88px,10.7vw,146px);letter-spacing:-5px;line-height:.98;
+ background:linear-gradient(180deg,#f0eee8 0%,#aaa69e 31%,#ded8ce 51%,#8c4b39 68%,#ff8b4b 83%,#692b1d 100%);
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 5px 2px #080706) drop-shadow(0 0 8px #b84d2c);
+ -webkit-text-stroke:1.2px #37221b;
+}
+.tagline{margin-top:13px;font-size:clamp(19px,2vw,27px);font-weight:900}
+.intro{font-size:20px;line-height:1.2}
+.hero-actions{gap:30px;margin-top:35px}
+.metal-button{
+ min-width:226px;min-height:72px;border-width:4px;border-radius:13px;
+ background:
+  radial-gradient(ellipse at 50% 0%,rgba(255,208,158,.65),transparent 44%),
+  linear-gradient(180deg,#f0a06b 0%,#a34c2e 16%,#4a2119 44%,#a94427 76%,#ed8750 100%);
+ box-shadow:0 0 0 2px #1b1512,0 5px 8px #000d,inset 0 2px 2px #ffe0b7,inset 0 -5px 7px #29130e,0 0 14px #ed713d88;
+}
+.metal-button.secondary{
+ background:
+  radial-gradient(ellipse at 50% 0%,rgba(255,208,158,.55),transparent 44%),
+  linear-gradient(180deg,#b8a79b 0%,#79483b 17%,#38221d 48%,#87422f 78%,#bd7554 100%);
+}
+.dashboard{max-width:1010px;grid-template-columns:1.15fr 1.15fr 1.15fr;gap:20px;margin-top:0}
+.info-panel{
+ min-height:178px;padding:16px 18px 14px;border:2px solid #77736b;border-radius:8px;
+ background:
+  radial-gradient(ellipse at 7% 3%,rgba(255,145,78,.22),transparent 17%),
+  radial-gradient(ellipse at 95% 100%,rgba(229,87,39,.18),transparent 16%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px),
+  linear-gradient(145deg,#55534d 0%,#302f2c 43%,#252422 74%,#4b4943 100%);
+ box-shadow:0 6px 13px #000d,inset 0 2px 2px #d9d1c366,inset 0 -5px 9px #000c,0 0 0 2px #171614;
+}
+.info-panel:before{
+ inset:5px;border:1px solid #171614;border-radius:4px;
+ background:
+  radial-gradient(circle at 5px 5px,#ded8ca 0 1px,#777166 2px,#161513 4px,transparent 5px),
+  radial-gradient(circle at calc(100% - 5px) 5px,#ded8ca 0 1px,#777166 2px,#161513 4px,transparent 5px),
+  radial-gradient(circle at 5px calc(100% - 5px),#ded8ca 0 1px,#777166 2px,#161513 4px,transparent 5px),
+  radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#ded8ca 0 1px,#777166 2px,#161513 4px,transparent 5px);
+ background-repeat:no-repeat;
+}
+.info-panel:after{
+ left:10px;right:10px;top:2px;height:4px;
+ background:repeating-linear-gradient(90deg,transparent 0 5px,rgba(255,181,119,.9) 5px 7px,#a64c2d 7px 10px,transparent 10px 16px);
+ box-shadow:0 0 5px #e46d3c,0 1px 3px #000;opacity:.82;
+}
+.tournament-stats strong{font-size:22px}
+.small-button{
+ min-height:37px;padding:6px 15px;border-width:3px;border-radius:7px;
+ background:linear-gradient(180deg,#e59a68 0%,#8f432c 20%,#421e18 48%,#a54b2b 80%,#e48650 100%);
+ box-shadow:0 0 0 2px #1b1512,0 4px 7px #000c,inset 0 2px 2px #ffdbb2,inset 0 -3px 5px #26120d,0 0 10px #e96b3988;
+}
+.guarantee-icon{color:#e68a52;text-shadow:0 0 8px #e66b35}
+@media(max-width:850px){
+ .topbar{gap:10px;padding:0 12px}.brand{min-width:145px;font-size:23px}
+ .navigation{gap:10px}.navigation a{font-size:11px}
+ .hero{padding-top:56px}.dashboard{gap:10px}
+}
+@media(max-width:650px){
+ .topbar{height:auto;min-height:64px;flex-wrap:wrap;padding:0 12px 10px}
+ .brand{min-width:0;height:60px;padding:0 10px}
+ .hero{min-height:390px;padding:50px 14px 28px}
+ .hero h1{font-size:clamp(65px,17vw,100px);letter-spacing:-3px}
+ .dashboard{grid-template-columns:1fr;max-width:420px;gap:12px;padding:0 16px}
+}
