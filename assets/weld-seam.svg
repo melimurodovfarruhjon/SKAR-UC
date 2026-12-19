@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="42" viewBox="0 0 1200 42">
+<defs>
+ <filter id="glow" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bead" x2="0" y2="1"><stop stop-color="#24140f"/><stop offset=".25" stop-color="#a64b26"/><stop offset=".48" stop-color="#ffc18a"/><stop offset=".7" stop-color="#71331f"/><stop offset="1" stop-color="#100d0b"/></linearGradient>
+</defs>
+<path d="M0 20 C18 13 24 27 42 19 S70 12 88 20 116 28 136 18 164 12 184 20 212 28 232 18 260 12 280 20 308 28 328 18 356 12 376 20 404 28 424 18 452 12 472 20 500 28 520 18 548 12 568 20 596 28 616 18 644 12 664 20 692 28 712 18 740 12 760 20 788 28 808 18 836 12 856 20 884 28 904 18 932 12 952 20 980 28 1000 18 1028 12 1048 20 1076 28 1096 18 1124 12 1144 20 1172 28 1200 18" fill="none" stroke="#120d0a" stroke-width="13" stroke-linecap="round"/>
+<path d="M0 18 C18 11 24 25 42 17 S70 10 88 18 116 26 136 16 164 10 184 18 212 26 232 16 260 10 280 18 308 26 328 16 356 10 376 18 404 26 424 16 452 10 472 18 500 26 520 16 548 10 568 18 596 26 616 16 644 10 664 18 692 26 712 16 740 10 760 18 788 26 808 16 836 10 856 18 884 26 904 16 932 10 952 18 980 26 1000 16 1028 10 1048 18 1076 26 1096 16 1124 10 1144 18 1172 26 1200 16" fill="none" stroke="url(#bead)" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M0 13 C18 6 24 20 42 12 S70 5 88 13 116 21 136 11 164 5 184 13 212 21 232 11 260 5 280 13 308 21 328 11 356 5 376 13 404 21 424 11 452 5 472 13 500 21 520 11 548 5 568 13 596 21 616 11 644 5 664 13 692 21 712 11 740 5 760 13 788 21 808 11 836 5 856 13 884 21 904 11 932 5 952 13 980 21 1000 11 1028 5 1048 13 1076 21 1096 11 1124 5 1144 13 1172 21 1200 11" fill="none" stroke="#f2a16b" stroke-opacity=".85" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
